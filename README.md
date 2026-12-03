@@ -74,11 +74,11 @@ python simulate_aeration.py ../data/processed/my_data.csv
 python validate_assumptions.py ../data/processed/my_data.csv
 ```
 
-The notebooks were run in Google Colab and contain their original outputs (notebook 02 also calls helper scripts that are not included; its classifier and aeration cells are self-contained).
+The notebooks were run in Google Colab and keep their original outputs. Notebook 02 needs final_wqi_dataset_3.csv and my_data.csv (provided by the mentor, not distributed here) next to it or in data/processed/.
 
 ## Prototype
 
-**Hardware:** Arduino (confirm model: UNO or Nano), ESP32, pH sensor, DS18B20 temperature sensor, TDS sensor, turbidity module, relay module, DC air pump with air stone, six plastic tanks holding samples from the six stages of the college STP.
+**Hardware:** Arduino UNO, ESP32, pH sensor, DS18B20 temperature sensor, TDS sensor, turbidity module, relay module, DC air pump with air stone, six plastic tanks holding samples from the six stages of the college STP.
 
 **Note:** only the ESP32 firmware is included in this repository; the Arduino sensor-acquisition sketch is not available (see `firmware/arduino_uno/README.md`).
 
