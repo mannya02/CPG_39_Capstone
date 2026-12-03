@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+# secrets: never commit Wi-Fi credentials
+secrets.h
+# large raw files (add back only if you are allowed to share the data)
+data/raw/*.csv
+data/raw/*.xlsx
