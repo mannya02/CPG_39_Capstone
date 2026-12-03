@@ -1,0 +1,34 @@
+{
+  "LSTM": {
+    "R2": 0.8655851657986042,
+    "RMSE": 0.028940934267633136,
+    "MAE": 0.021664191334811556,
+    "n_train": 13518,
+    "n_test": 3380,
+    "split": "chronological 80:20, 10-step sequences, seed 42, 10 epochs"
+  },
+  "GRU": {
+    "R2": 0.8502486594838263,
+    "RMSE": 0.030547403804719507,
+    "MAE": 0.023047810328731887,
+    "n_train": 13518,
+    "n_test": 3380,
+    "split": "chronological 80:20, 10-step sequences, seed 42, 10 epochs"
+  },
+  "BiLSTM": {
+    "R2": 0.8526365538577388,
+    "RMSE": 0.030302874769403302,
+    "MAE": 0.02287560539858289,
+    "n_train": 13518,
+    "n_test": 3380,
+    "split": "chronological 80:20, 10-step sequences, seed 42, 10 epochs"
+  },
+  "BiGRU": {
+    "R2": 0.8620841498467844,
+    "RMSE": 0.02931541434865736,
+    "MAE": 0.021944847695999654,
+    "n_train": 13518,
+    "n_test": 3380,
+    "split": "chronological 80:20, 10-step sequences, seed 42, 10 epochs"
+  }
+}

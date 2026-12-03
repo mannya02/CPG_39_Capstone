@@ -1,0 +1,36 @@
+{
+  "n": 33816,
+  "means": {
+    "BOD": 10.31,
+    "COD": 49.78,
+    "TSS": 33.06
+  },
+  "cod_vs_tss_all": {
+    "intercept": 49.53,
+    "slope": 0.007,
+    "R2": 0.0003,
+    "n": 33816
+  },
+  "pearson_tss_cod": 0.016,
+  "cod_vs_tss_top1pct_tss_removed": {
+    "intercept": 48.33,
+    "slope": 0.042,
+    "R2": 0.0006,
+    "n": 33477
+  },
+  "bod_cod_ratio": {
+    "median": 0.198,
+    "q1": 0.198,
+    "q3": 0.231
+  },
+  "top5_ratio_values": {
+    "0.198": 12356,
+    "0.165": 5244,
+    "0.264": 4174,
+    "0.231": 1878,
+    "0.214": 775
+  },
+  "top5_share_percent": 72.2,
+  "pearson_bod_cod": 0.882,
+  "max_repeat_tss_value": 59
+}
